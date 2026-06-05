@@ -1,0 +1,28 @@
+# Outputs (data, models, plots)
+outputs/
+!outputs/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Data files (keep out of git)
+data/*
+!data/.gitkeep
+*.pth
+*.npy
+*.h5
+
+# Configs with real paths (commit only template configs)
+configs/local_*.yaml
+
+# OS
+.DS_Store

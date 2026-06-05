@@ -1,0 +1,45 @@
+# ── Data ─────────────────────────────────────────────────────────────────────
+data_path: data/exp_18_full_data.pkl
+
+# Optional: restrict training to a subset of cell IDs.
+# If omitted, all cells in the data file are used.
+# cell_ids: [1, 2, 3, ...]
+
+# ── Model ────────────────────────────────────────────────────────────────────
+n_on_kernels:    2
+n_off_kernels:   2
+n_mixed_kernels: 0
+kernel_sizes:    [24]            # single int used as square kernel size
+activation:      relu            # relu | elu | softplus
+init_sigma:      0.28            # Gaussian init width (fraction of kernel half-width)
+batch_norm:      true
+dropout_rate:    0.2
+final_relu:      true            # use softplus output nonlinearity
+
+# ── Regularization ───────────────────────────────────────────────────────────
+smoothness_reg:  1.0e-4          # Laplacian smoothness on conv kernels
+center_mass_reg: 0.0             # center-of-mass penalty on kernels
+mask_reg:        1.0e-4          # L1 on spatial masks
+weights_reg:     1.32e-3         # L1 on readout weights
+
+# ── Training ─────────────────────────────────────────────────────────────────
+learning_rate:      0.01
+num_epochs:         100
+batch_size:         32
+patience:           15           # early-stopping patience (epochs)
+scheduler_patience: 5            # ReduceLROnPlateau patience
+
+# ── Hyperparameter search (scripts/search.py) ─────────────────────────────────
+n_trials:        3
+num_epochs_search: 100
+
+# Optional: point to a previous search result to skip re-running search
+# best_params_path: outputs/best_params.pkl
+
+# ── Output ───────────────────────────────────────────────────────────────────
+# # output_dir: outputs/my_run   # defaults to outputs/run_<timestamp>
+
+# ── Evaluation / lSTA (scripts/evaluate.py) ──────────────────────────────────
+# img_path:    /path/to/images   # directory with image_<N>_image.png files
+# img_numbers: [1, 2, 3, 4]     # which images to use for model lSTA
+# dmd_size:    864               # center-crop size applied to raw images
