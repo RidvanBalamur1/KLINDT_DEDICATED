@@ -1,0 +1,104 @@
+{
+  "monkeyN": {
+    "ceiling": 0.9969802597903885,
+    "rows": [
+      {
+        "model": "Gaussian (baseline)",
+        "matched_test": 0.7456325068382299,
+        "tuned_test": null,
+        "best_params": {}
+      },
+      {
+        "model": "Factorized single",
+        "matched_test": 0.752449059524953,
+        "tuned_test": 0.7655304074287415,
+        "best_params": {
+          "lr": 0.0025116951677707665,
+          "weight_decay": 0.0005999831250419876,
+          "dropout": 5.687028443760822e-05,
+          "mask_reg": 6.178798422063631e-06,
+          "weights_reg": 0.0003203520275644224,
+          "smooth_reg": 1.2353761828181227e-06
+        }
+      },
+      {
+        "model": "Factorized ON/OFF",
+        "matched_test": 0.7241952325229076,
+        "tuned_test": 0.7475963234901428,
+        "best_params": {
+          "lr": 0.0029978661311885367,
+          "weight_decay": 8.436576340794383e-05,
+          "dropout": 7.525649276192301e-05,
+          "mask_reg": 0.0012392737288179922,
+          "weights_reg": 0.00022319266306397852,
+          "smooth_reg": 1.4031344004550716e-06
+        }
+      },
+      {
+        "model": "ON/OFF/Mixed (#2)",
+        "matched_test": 0.7200574121556772,
+        "tuned_test": 0.7461872100830078,
+        "best_params": {
+          "lr": 0.0008049743804725301,
+          "weight_decay": 6.974192712252848e-06,
+          "dropout": 2.3373682492228295e-05,
+          "mask_reg": 9.259643379755204e-05,
+          "weights_reg": 0.0001123171757847263,
+          "smooth_reg": 9.254994412749821e-06,
+          "polarity_pct": 99.0
+        }
+      }
+    ]
+  },
+  "monkeyF": {
+    "ceiling": 0.9957634794363401,
+    "rows": [
+      {
+        "model": "Gaussian (baseline)",
+        "matched_test": 0.7453871823879602,
+        "tuned_test": null,
+        "best_params": {}
+      },
+      {
+        "model": "Factorized single",
+        "matched_test": 0.7513364187201187,
+        "tuned_test": 0.771692156791687,
+        "best_params": {
+          "lr": 0.002497191031369827,
+          "weight_decay": 0.005597738108007564,
+          "dropout": 0.00023210420889560574,
+          "mask_reg": 1.9170822751196654e-05,
+          "weights_reg": 0.00023659158069387016,
+          "smooth_reg": 2.576966063672345e-06
+        }
+      },
+      {
+        "model": "Factorized ON/OFF",
+        "matched_test": 0.7269815973396654,
+        "tuned_test": 0.7556904554367065,
+        "best_params": {
+          "lr": 0.002993623730541866,
+          "weight_decay": 0.00021893009752345456,
+          "dropout": 0.0007322441778691659,
+          "mask_reg": 4.564830205171261e-06,
+          "weights_reg": 5.9928546203573696e-05,
+          "smooth_reg": 5.041089945232527e-05
+        }
+      },
+      {
+        "model": "ON/OFF/Mixed (#2)",
+        "matched_test": 0.7237425958178608,
+        "tuned_test": 0.7438598275184631,
+        "best_params": {
+          "lr": 0.0009424852484629507,
+          "weight_decay": 2.1741317179749606e-06,
+          "dropout": 0.0006279140714962976,
+          "mask_reg": 6.2619087325734185e-06,
+          "weights_reg": 5.7567183741341125e-05,
+          "smooth_reg": 3.1449220854855783e-06,
+          "polarity_pct": 99.0
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+# Local data (see README §3 — download from GIN / things-initiative.org)
+data/
+# Training outputs
+runs/
+logs/
+__pycache__/
+*.pyc

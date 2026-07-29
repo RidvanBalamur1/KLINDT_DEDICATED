@@ -1,0 +1,10 @@
+# Versions this code was developed and run with (Python 3.11.5).
+# Nothing here is version-critical except torch/torchvision needing to match.
+torch==2.1.1
+torchvision==0.16.1
+numpy==1.26.2
+h5py==3.16.0
+Pillow==10.0.1
+matplotlib==3.8.0
+scipy==1.11.4
+optuna==3.4.0        # only needed for search_klindt_readout.py
